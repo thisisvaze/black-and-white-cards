@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Accessories use the same coordinate system as the Noto Avatar artwork. -->
+  <defs>
+    <g id="party" stroke-linejoin="round" stroke-width="19" stroke="#000" fill="#fff">
+      <g transform="rotate(-23 390 320)">
+        <path d="M252 315 381 68 510 315Q390 364 252 315Z" stroke="#fff" stroke-width="43"/>
+        <path d="M252 315 381 68 510 315Q390 364 252 315Z"/>
+        <circle cx="381" cy="81" r="34" fill="#000"/>
+        <path d="m334 163 85-13 26 54-145 23Zm-55 114 186-31 23 45-228 23Z" fill="#000" stroke="none"/>
+      </g>
+    </g>
+    <g id="bow" transform="rotate(-32 325 335)" stroke="#000" stroke-width="21" stroke-linejoin="round" stroke-linecap="round" fill="#fff">
+      <path d="M328 310Q162 149 164 327T328 352Q495 510 492 329T328 310Z"/>
+      <path d="m256 319 66 11 73-12" fill="none" stroke-width="16"/>
+      <rect x="288" y="286" width="78" height="92" rx="32"/>
+    </g>
+    <g id="headphones" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M198 625C109 178 636 33 775 375" fill="none" stroke="#000" stroke-width="77"/>
+      <path d="M198 625C109 178 636 33 775 375" fill="none" stroke="#fff" stroke-width="32"/>
+      <g transform="rotate(-15 237 630)" fill="#000" stroke="#fff" stroke-width="13">
+        <rect x="136" y="514" width="179" height="230" rx="83"/>
+        <rect x="253" y="498" width="88" height="258" rx="40"/>
+        <path d="M191 588v70" stroke-width="17"/>
+      </g>
+    </g>
+    <g id="lightning" transform="translate(16 -13)" stroke="#000" stroke-width="19" stroke-linejoin="round">
+      <path d="m275 689-105 106 70-5-30 102 143-153-74 14 24-65Z" stroke="#fff" stroke-width="40" fill="#fff"/>
+      <path d="m275 689-105 106 70-5-30 102 143-153-74 14 24-65Z" fill="#000"/>
+      <circle cx="287" cy="690" r="26" fill="#fff"/>
+    </g>
+    <g id="horns" stroke-linecap="round" stroke-linejoin="round" fill="#fff" stroke="#000" stroke-width="22">
+      <path d="M294 407Q157 369 198 158Q244 274 422 287Q398 380 294 407Z"/>
+      <path d="M579 259Q724 245 727 117Q841 269 704 359Q626 354 579 259Z"/>
+    </g>
+    <g id="flower" transform="translate(302 347)" fill="#fff" stroke="#000" stroke-width="20" stroke-linejoin="round">
+      <path d="M-50-76C-97-216 97-216 50-76C153-191 221-8 88-2C245 61 82 211 46 75C91 216-91 216-46 75C-82 211-245 61-88-2C-221-8-153-191-50-76Z"/>
+      <circle r="53" fill="#000"/>
+    </g>
+    <g id="halo" transform="rotate(-10 485 153)" fill="none">
+      <ellipse cx="485" cy="153" rx="239" ry="62" stroke="#000" stroke-width="62"/>
+      <ellipse cx="485" cy="153" rx="239" ry="62" stroke="#fff" stroke-width="22"/>
+    </g>
+    <g id="stars" stroke="#000" stroke-width="18" stroke-linejoin="round" fill="#fff">
+      <path d="M236 252Q256 375 348 382Q253 408 238 519Q211 414 113 393Q213 364 236 252Z"/>
+      <path d="M370 132Q379 218 454 228Q381 239 374 326Q354 244 282 231Q356 214 370 132Z"/>
+      <path d="m383 390 14 40 41 13-40 11-15 39-11-38-39-12 38-13Z" fill="#000" stroke="#fff" stroke-width="12"/>
+    </g>
+  </defs>
+</svg>
